@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12月系學會例會</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, calm and retro: a student-association screening programme, hushed not loud
+   IDEA a film-festival ticket printed on crumpled blue paper, torn at the edges, one orange pen line
+   PICTURE cover: torn paper over a library-shelf silhouette; inner slides: a perforated ticket per department
+   COLOUR dusty blue paper #A9B8C9, slate ink #3D5371, ivory #F1F2EE on slate, orange accent #C8703A
+   TYPE LXGW WenKai TC (hand lettering) + Noto Serif TC (headings and body)
+   LAYOUT one 16:9 stage per slide, centred in the window; on phones the stage shrinks, everything scales in cqw */
+:root{color-scheme:light;--paper:#A9B8C9;--paper2:#BCC8D5;--slate:#3D5371;--slate2:#33475f;--ivory:#F1F2EE;--orange:#C8703A;--ink:#2D3F57}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#22303f;color:var(--ink);font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="intro">
+<style>
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;background:#F1F2EE;animation:deepen 2.6s ease-in-out forwards;cursor:pointer;transition:opacity 1.1s ease}
+#intro.out{opacity:0;pointer-events:none}
+@keyframes deepen{0%{background:#F1F2EE}50%{background:#A9B8C9}100%{background:#3D5371}}
+#intro .t{font-family:"LXGW WenKai TC","Kaiti TC","DFKai-SB",cursive;font-size:clamp(40px,9vw,112px);letter-spacing:.9em;padding-left:.9em;opacity:0;animation:rise 2.2s ease .3s forwards,inkfade 2.6s ease-in-out forwards}
+#intro .s{margin-top:18px;font-size:clamp(13px,1.6vw,18px);letter-spacing:.45em;padding-left:.45em;opacity:0;animation:rise 1.6s ease 1.1s forwards,inkfade 2.6s ease-in-out forwards}
+#intro svg{display:block;width:min(70vw,640px);height:24px;margin:6px auto 0;overflow:visible}
+#intro path{fill:none;stroke:#C8703A;stroke-width:.35;stroke-linecap:round;stroke-dasharray:120;stroke-dashoffset:120;animation:draw 1.4s ease 1.2s forwards}
+@keyframes rise{to{opacity:1;letter-spacing:.5em;padding-left:.5em}}
+@keyframes inkfade{0%{color:#3D5371}55%{color:#3D5371}100%{color:#F1F2EE}}
+@keyframes draw{to{stroke-dashoffset:0}}
+body.intro .rv{opacity:0!important;transform:translateY(1.4cqw)!important}
+body.intro .wave{stroke-dashoffset:120!important}
+</style>
+<div id="intro" aria-label="開場動畫，點一下略過">
+  <div><div class="t">十二月例會</div>
+  <svg viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 6 C8 2 14 9 22 5 S36 2 44 6 S60 9 68 5 S84 2 92 6 L100 7"/></svg>
+  <div class="s">NTU LIS SA ・ 12/7</div></div>
+</div>
+<style>
+.deck{position:absolute;inset:0 0 64px 0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:center;display:grid;place-items:center;padding:12px}
+.stage{position:relative;container-type:inline-size;width:min(100%,calc((100vh - 64px - 24px) * 16 / 9));aspect-ratio:16/9;overflow:hidden;background-color:var(--paper);box-shadow:0 18px 50px #0006}
+.paper{position:absolute;inset:0;background-image:var(--grain),radial-gradient(120% 90% at 30% 20%,var(--paper2),var(--paper) 60%);background-size:cover}
+.crease{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#fff2 31%,transparent 33%),linear-gradient(200deg,transparent 55%,#0000000d 56%,transparent 58%),linear-gradient(80deg,transparent 70%,#ffffff1a 71%,transparent 73%)}
+.corner{position:absolute;top:2.6cqw;font-size:1.55cqw;line-height:1.25;color:var(--slate);font-weight:500;letter-spacing:.1em;z-index:3;display:flex;flex-direction:column;align-items:center;gap:.4cqw}
+.corner.l{left:2.4cqw}.corner.r{right:2.4cqw}
+.corner span{writing-mode:vertical-rl}
+.corner b{font-weight:500;letter-spacing:0}
+.hand{font-family:"LXGW WenKai TC","Kaiti TC","DFKai-SB",cursive}
+.ghost{position:absolute;left:0;right:0;top:3.6cqw;text-align:center;font-size:6.4cqw;color:#ffffff38;letter-spacing:.12em;z-index:1}
+.ghost small{display:block;font-size:1.5cqw;letter-spacing:.2em;font-style:italic;color:#ffffff55}
+.brand{position:absolute;left:0;right:0;bottom:2.2cqw;text-align:center;font-size:1.35cqw;letter-spacing:.35em;color:var(--ivory);z-index:4}
+.brand.dk{color:var(--slate)}
+.rv{opacity:0;transform:translateY(1.4cqw);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+.on .rv{opacity:1;transform:none}
+.nojs .rv{opacity:1;transform:none}
+.wave{fill:none;stroke:var(--orange);stroke-width:.32;stroke-linecap:round;stroke-dasharray:120;stroke-dashoffset:120;transition:stroke-dashoffset 1.6s ease .5s}
+.on .wave,.nojs .wave{stroke-dashoffset:0}
+</style>
+
+<!-- shared drawings -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="tear" viewBox="0 0 160 30" preserveAspectRatio="none"><path id="tearPath" d="M0 8 L160 8 L160 30 L0 30Z"/></symbol>
+    <symbol id="shelf" viewBox="0 0 160 40" preserveAspectRatio="xMidYMax slice"><g id="shelfG"></g></symbol>
+  </defs>
+</svg>
+
+<main class="deck" id="deck">
+
+<!-- 1 cover -->
+<style>
+.cv-title{position:absolute;left:0;right:0;top:7cqw;text-align:center;z-index:3}
+.cv-top{font-size:3.4cqw;color:var(--slate);letter-spacing:.08em}
+.cv-top small{display:block;font-size:1.5cqw;font-style:italic;letter-spacing:.15em;margin-bottom:.3cqw}
+.cv-big{position:relative;display:inline-block;margin-top:2.6cqw;font-size:8.6cqw;font-weight:700;color:var(--slate);letter-spacing:.55em;padding-left:.55em;line-height:1.1}
+.cv-big svg{position:absolute;left:-2%;top:30%;width:104%;height:40%;overflow:visible}
+.cv-en{margin-top:1.4cqw;font-size:2.2cqw;letter-spacing:.42em;color:var(--slate)}
+.cv-date{display:flex;align-items:center;justify-content:center;gap:1.4cqw;margin-top:1.8cqw;color:var(--slate)}
+.cv-date b{font-size:5cqw;color:var(--orange);font-weight:500}
+.cv-date i{display:block;width:12cqw;height:1px;background:var(--slate)}
+.cv-date span{font-size:1.7cqw;letter-spacing:.2em}
+.band{position:absolute;left:0;right:0;bottom:0;height:34%;z-index:2}
+.band svg{position:absolute;inset:0;width:100%;height:100%}
+.band .t{fill:var(--slate)}
+.band .s{position:absolute;left:0;right:0;bottom:0;height:78%;opacity:.55}
+.band .s svg{fill:var(--slate2)}
+.figure{position:absolute;left:50%;bottom:7.5cqw;width:4.6cqw;height:9cqw;transform:translateX(-50%);z-index:3}
+.figure i{position:absolute;left:50%;transform:translateX(-50%);border-radius:50%}
+.figure .hd{top:0;width:2.4cqw;height:2.4cqw;background:#efe3cf}
+.figure .bd{top:2cqw;width:4.6cqw;height:7cqw;border-radius:45% 45% 14% 14%;background:var(--orange)}
+</style>
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div>
+  <div class="corner r"><span>圖資系學會</span></div>
+  <div class="cv-title">
+    <div class="cv-top hand rv"><small>NTU LIS Student Association</small>系學會例會</div>
+    <div class="cv-big rv" style="--d:.2s">十二月例會<svg viewBox="0 0 100 10" preserveAspectRatio="none"><path class="wave" d="M0 6 C8 2 14 9 22 5 S36 2 44 6 S60 9 68 5 S84 2 92 6 L100 7"/></svg></div>
+    <div class="cv-en rv" style="--d:.35s">December Meeting</div>
+    <div class="cv-date rv" style="--d:.5s"><b>12</b><i></i><span>MON.</span><i></i><b>07</b></div>
+  </div>
+  <div class="band"><svg><use href="#tear"/></svg><svg class="t" viewBox="0 0 160 30" preserveAspectRatio="none"><use href="#tear"/></svg><div class="s"><svg viewBox="0 0 160 40" preserveAspectRatio="xMidYMax slice"><use href="#shelf"/></svg></div></div>
+  <div class="figure rv" style="--d:.8s"><i class="bd"></i><i class="hd"></i></div>
+  <div class="brand">臺大圖資系學會　NTU LIS SA</div>
+</div></section>
+
+<!-- sign in -->
+<section class="slide sec"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">簽到<small>Attendance</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <div class="en">Attendance</div>
+    <hr class="dash">
+    <h2 style="font-size:6cqw;letter-spacing:.6em;padding-left:.6em">簽到</h2>
+    <hr class="dash">
+    <div class="flow"><span>12/7（一）系學會例會</span><i></i><span>進場請先簽到～</span></div>
+  </div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
+</div></section>
+
+<!-- ticket shared -->
+<style>
+.tk{position:absolute;left:20cqw;right:20cqw;top:13.5cqw;bottom:6cqw;z-index:2;color:var(--ivory);padding:3.4cqw 6cqw 2.6cqw;display:flex;flex-direction:column;background-color:var(--slate);background-image:repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#00000010 0 1px,transparent 1px 7px);-webkit-mask:radial-gradient(circle .85cqw at 0 50%,#0000 96%,#000) left/51% 2.3cqw repeat-y,radial-gradient(circle .85cqw at 100% 50%,#0000 96%,#000) right/51% 2.3cqw repeat-y;mask:radial-gradient(circle .85cqw at 0 50%,#0000 96%,#000) left/51% 2.3cqw repeat-y,radial-gradient(circle .85cqw at 100% 50%,#0000 96%,#000) right/51% 2.3cqw repeat-y}
+.tk.on-in{transition:none}
+.tk h2{margin:0;text-align:center;font-size:4.6cqw;font-weight:900;letter-spacing:.32em;padding-left:.32em;line-height:1.15}
+.tk .en{text-align:center;font-size:1.75cqw;letter-spacing:.32em;margin-top:.6cqw;color:#dfe5ee}
+.dash{border:0;border-top:.22cqw dashed #e9edf2aa;margin:1.8cqw 0 1.6cqw}
+.rows{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;justify-content:center;gap:1.5cqw;flex:1}
+.rows li{display:flex;align-items:baseline;gap:1.2cqw;font-size:2.35cqw;font-weight:700;line-height:1.35}
+.rows li span{flex:none;max-width:85%}
+.rows li::after{content:"";flex:1;border-bottom:.18cqw dashed #e9edf280;transform:translateY(-.5cqw)}
+.rows li small{display:block;font-size:1.45cqw;font-weight:500;color:#d6dde7;margin-top:.3cqw}
+.rows a{color:#f3c9a6;text-decoration:underline;text-underline-offset:.3em}
+.tk .foot{display:flex;justify-content:space-between;align-items:center;font-size:1.4cqw;letter-spacing:.2em;color:#d6dde7;margin-top:1.4cqw}
+.tk .foot b{color:#f3c9a6;font-weight:500;letter-spacing:.1em}
+.num{position:absolute;left:4cqw;bottom:3cqw;z-index:3;color:var(--slate);font-size:1.4cqw;letter-spacing:.2em}
+.num b{display:block;font-size:4.4cqw;color:var(--orange);font-weight:500;letter-spacing:0;line-height:1}
+</style>
+
+<!-- 2 section -->
+<style>
+.sec .tk{top:9cqw;bottom:9cqw;left:15cqw;right:15cqw;justify-content:center;text-align:center}
+.sec .tk h2{font-size:4cqw;letter-spacing:.2em;padding-left:.2em;line-height:1.45}
+.sec .flow{display:flex;justify-content:center;align-items:center;gap:1.4cqw;font-size:1.9cqw;color:#dfe5ee;margin-top:.4cqw}
+.sec .flow i{display:block;width:5cqw;height:.18cqw;background:var(--orange)}
+</style>
+<section class="slide sec"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <div class="en">Progress Report &amp; Discussion</div>
+    <hr class="dash">
+    <h2>12月各部門進度報告<br>與共同討論事項 📋</h2>
+    <hr class="dash">
+    <div class="flow"><span>正副會長</span><i></i><span>五部門報告</span><i></i><span>共同討論</span></div>
+  </div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
+</div></section>
+
+<!-- department slides are written out in full -->
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">正副會長<small>President &amp; Vice President</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>正副會長</h2><div class="en">President &amp; VP.</div><hr class="dash">
+    <ul class="rows">
+      <li class="rv" style="--d:.25s"><span>圖資系徽討論＋實施</span></li>
+      <li class="rv" style="--d:.4s"><span>系館、學輔室掩門提醒</span></li>
+      <li class="rv" style="--d:.55s"><span>系學會網站宣傳！！<small>再次拜託大家多多點擊　<a href="https://www.ntulissa.com/en">ntulissa.com/en</a></small></span></li>
+    </ul>
+    <div class="foot"><span>B15 NTU LIS SA</span><b>12月例會</b></div>
+  </div>
+  <div class="num"><b>01</b>報告</div>
+</div></section>
+
+<!-- website spotlight -->
+<style>
+.web .tk h2{font-size:3.4cqw;letter-spacing:.06em;padding-left:0}
+.web .url{display:block;text-align:center;font-size:3.6cqw;font-weight:700;color:var(--ivory);text-decoration:none;letter-spacing:.03em;margin:.6cqw 0 .2cqw}
+.web .url span{border-bottom:.3cqw solid var(--orange);padding-bottom:.2cqw}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw;margin-top:1.8cqw;flex:1}
+.feat div{border:.18cqw dashed #e9edf280;padding:1.4cqw 1.6cqw;display:flex;flex-direction:column;justify-content:center}
+.feat b{font-size:2.3cqw}
+.feat p{margin:.5cqw 0 0;font-size:1.5cqw;color:#d6dde7;line-height:1.5}
+.web .ask{text-align:center;font-size:2cqw;margin-top:1.6cqw;color:#f3c9a6}
+</style>
+<section class="slide web"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">系學會官網<small>ntulissa.com</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>系學會網站新功能上線</h2>
+    <hr class="dash">
+    <a class="url rv" style="--d:.2s" href="https://www.ntulissa.com/en"><span>www.ntulissa.com/en</span></a>
+    <div class="feat">
+      <div class="rv" style="--d:.35s"><b>幹部介紹</b><p>五個部門的部長、部員都在各部頁面，新成員也上去了</p></div>
+      <div class="rv" style="--d:.5s"><b>活動倒數</b><p>資訊總覽頁直接顯示「下一場活動」還有幾天</p></div>
+    </div>
+    <div class="ask rv" style="--d:.65s">再次拜託大家多多點擊、分享給同學與直屬！！</div>
+  </div>
+  <div class="num"><b>01</b>報告</div>
+</div></section>
+
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">活動部<small>Event Affairs</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>活動部</h2><div class="en">Event Affairs</div><hr class="dash">
+    <ul class="rows">
+      <li class="rv" style="--d:.25s"><span>聖誕小聚時間與宣傳</span></li>
+      <li class="rv" style="--d:.4s"><span>圖資之夜合辦對象、預計舉辦時間說明</span></li>
+    </ul>
+    <div class="foot"><span>B15 NTU LIS SA</span><b>12月例會</b></div>
+  </div>
+  <div class="num"><b>02</b>報告</div>
+</div></section>
+
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">行政部<small>General Affairs</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>行政部</h2><div class="en">General Affairs</div><hr class="dash">
+    <ul class="rows">
+      <li class="rv" style="--d:.25s"><span>115-1 支出與收入報告</span></li>
+      <li class="rv" style="--d:.4s"><span>下學期預算分配報告</span></li>
+    </ul>
+    <div class="foot"><span>B15 NTU LIS SA</span><b>12月例會</b></div>
+  </div>
+  <div class="num"><b>03</b>報告</div>
+</div></section>
+
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">學術部<small>Academic Affairs</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>學術部</h2><div class="en">Academic Affairs</div><hr class="dash">
+    <ul class="rows">
+      <li class="rv" style="--d:.25s"><span>杜鵑花節預計構想</span></li>
+    </ul>
+    <div class="foot"><span>B15 NTU LIS SA</span><b>12月例會</b></div>
+  </div>
+  <div class="num"><b>04</b>報告</div>
+</div></section>
+
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">形宣部<small>Image &amp; Publicity</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>形宣部</h2><div class="en">Image &amp; Publicity</div><hr class="dash">
+    <ul class="rows">
+      <li class="rv" style="--d:.25s"><span>幹部介紹發文</span></li>
+    </ul>
+    <div class="foot"><span>B15 NTU LIS SA</span><b>12月例會</b></div>
+  </div>
+  <div class="num"><b>05</b>報告</div>
+</div></section>
+
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="ghost hand">體育部<small>Sport Affairs</small></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <h2>體育部</h2><div class="en">Sport Affairs</div><hr class="dash">
+    <ul class="rows">
+      <li class="rv" style="--d:.25s"><span>小圖盃舉辦情形</span></li>
+    </ul>
+    <div class="foot"><span>B15 NTU LIS SA</span><b>12月例會</b></div>
+  </div>
+  <div class="num"><b>06</b>報告</div>
+</div></section>
+
+<!-- discussion -->
+<section class="slide sec"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="tk rv">
+    <div class="en">Open Discussion</div>
+    <hr class="dash">
+    <h2>共同討論時間</h2>
+    <hr class="dash">
+    <div class="flow"><span>對各部報告有想法、或其他想提的事，都歡迎在這時候提出～</span></div>
+  </div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
+</div></section>
+
+<!-- end -->
+<style>
+.end-t{position:absolute;left:0;right:0;top:12cqw;text-align:center;z-index:3;color:var(--slate)}
+.end-t h2{position:relative;display:inline-block;margin:0;font-size:7.4cqw;font-weight:700;letter-spacing:.4em;padding-left:.4em}
+.end-t h2 svg{position:absolute;left:-2%;top:32%;width:104%;height:40%;overflow:visible}
+.end-t p{margin:1.6cqw 0 0;font-size:2cqw;letter-spacing:.4em}
+</style>
+<section class="slide"><div class="stage">
+  <div class="paper"></div><div class="crease"></div>
+  <div class="corner l"><b>2026</b><span>十二月</span></div><div class="corner r"><span>圖資系學會</span></div>
+  <div class="end-t">
+    <h2 class="rv">今天辛苦了<svg viewBox="0 0 100 10" preserveAspectRatio="none"><path class="wave" d="M0 6 C8 2 14 9 22 5 S36 2 44 6 S60 9 68 5 S84 2 92 6 L100 7"/></svg></h2>
+    <p class="rv" style="--d:.3s">See you next month</p>
+  </div>
+  <div class="band"><svg class="t" viewBox="0 0 160 30" preserveAspectRatio="none"><use href="#tear"/></svg><div class="s"><svg viewBox="0 0 160 40" preserveAspectRatio="xMidYMax slice"><use href="#shelf"/></svg></div></div>
+  <div class="brand">臺大圖資系學會　NTU LIS SA</div>
+</div></section>
+
+</main>
+
+<style>
+.bar{position:fixed;left:0;right:0;bottom:0;height:64px;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 16px;color:#dfe5ee;font-size:14px}
+.bar button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:#ffffff10;color:inherit;font-size:18px;cursor:pointer}
+.bar button:hover{background:#ffffff26}
+.bar button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.dots{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}
+.dots i{width:7px;height:7px;border-radius:50%;background:#ffffff40;cursor:pointer}
+.dots i.cur{background:var(--orange)}
+.count{position:fixed;top:18px;right:20px;background:#00000055;color:#fff;padding:4px 12px;border-radius:999px;font:500 14px system-ui,sans-serif;z-index:9;font-variant-numeric:tabular-nums}
+.fs{position:absolute;right:16px}
+@media (max-width:600px){.fs{display:none}.count{top:8px;right:8px}}
+</style>
+<div class="count" id="count">1 / 12</div>
+<nav class="bar">
+  <button id="prev" aria-label="上一頁">‹</button>
+  <div class="dots" id="dots"></div>
+  <button id="next" aria-label="下一頁">›</button>
+  <button class="fs" id="fs" aria-label="全螢幕">⛶</button>
+</nav>
+
+<script>
+{
+  const root=document.documentElement;
+  // paper grain as a static SVG noise image
+  const grain="url(\"data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0"/></filter><rect width="400" height="400" filter="url(#n)" opacity=".35"/><filter id="m"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2"/><feColorMatrix values="0 0 0 0 .2  0 0 0 0 .25  0 0 0 0 .35  0 0 0 .35 0"/></filter><rect width="400" height="400" filter="url(#m)" opacity=".45"/></svg>')+"\")";
+  root.style.setProperty('--grain',grain);
+
+  // seeded random for the torn edge and the shelf
+  let seed=20261206;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  let d='M0 30 L0 9';
+  for(let x=0;x<=160;x+=1.6){d+=` L${x.toFixed(1)} ${(6+rnd()*4+Math.sin(x/9)*1.6).toFixed(2)}`}
+  d+=' L160 30Z';
+  document.getElementById('tearPath').setAttribute('d',d);
+  let g='',x=0;
+  while(x<160){const w=1.4+rnd()*2.6,h=12+rnd()*18;g+=`<rect x="${x.toFixed(1)}" y="${(40-h).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx=".3"/>`;x+=w+.35;if(rnd()<.08)x+=3}
+  document.getElementById('shelfG').innerHTML=g;
+
+  const deck=document.getElementById('deck');
+  const slides=[...deck.querySelectorAll('.slide')];
+  const count=document.getElementById('count');
+  const dots=document.getElementById('dots');
+  dots.innerHTML=slides.map((_,i)=>`<i data-i="${i}" title="第 ${i+1} 頁"></i>`).join('');
+  const dotEls=[...dots.children];
+  let cur=0;
+  const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})};
+  const mark=i=>{cur=i;count.textContent=`${i+1} / ${slides.length}`;dotEls.forEach((d,j)=>d.classList.toggle('cur',j===i))};
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>.6){const i=slides.indexOf(e.target);e.target.classList.add('on');mark(i)}else if(e.intersectionRatio<.1){e.target.classList.remove('on')}}},{root:deck,threshold:[0,.1,.6,1]});
+  slides.forEach(s=>io.observe(s));
+  document.getElementById('prev').onclick=()=>go(cur-1);
+  document.getElementById('next').onclick=()=>go(cur+1);
+  dots.onclick=e=>{if(e.target.dataset.i)go(+e.target.dataset.i)};
+  addEventListener('keydown',e=>{
+    if(!ended)return;
+    if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}
+    else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(slides.length-1);
+  });
+  document.getElementById('fs').onclick=()=>{try{const p=document.fullscreenElement?document.exitFullscreen():root.requestFullscreen();p&&p.catch&&p.catch(()=>{})}catch(err){}};
+  // opening: pale to deep, then fade out to the cover
+  const intro=document.getElementById('intro');
+  let ended=false;
+  const endIntro=()=>{if(ended)return;ended=true;intro.classList.add('out');document.body.classList.remove('intro');setTimeout(()=>intro.remove(),1200)};
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){intro.remove();document.body.classList.remove('intro')}
+  else{setTimeout(endIntro,3000);intro.addEventListener('click',endIntro);addEventListener('keydown',endIntro,{once:true})}
+  mark(0);slides[0].classList.add('on');
+}
+</script>
+<noscript><style>#intro{display:none}body.intro .rv{opacity:1!important;transform:none!important}.rv{opacity:1!important;transform:none!important}.wave{stroke-dashoffset:0!important}</style></noscript>
+</body>
+</html>
