@@ -77,9 +77,9 @@ body.intro .wave{stroke-dashoffset:120!important}
 <!-- 1 cover -->
 <style>
 .cv-title{position:absolute;left:0;right:0;top:7cqw;text-align:center;z-index:3}
-.cv-top{font-size:3.4cqw;color:var(--slate);letter-spacing:.08em}
+.cv-top{font-size:3.4cqw;color:#26374f;letter-spacing:.08em}
 .cv-top small{display:block;font-size:1.5cqw;font-style:italic;letter-spacing:.15em;margin-bottom:.3cqw}
-.cv-big{position:relative;display:inline-block;margin-top:2.6cqw;font-size:8.6cqw;font-weight:700;color:var(--slate);letter-spacing:.55em;padding-left:.55em;line-height:1.1}
+.cv-big{position:relative;display:inline-block;margin-top:2.6cqw;font-size:8.6cqw;font-weight:700;color:#24344b;letter-spacing:.55em;padding-left:.55em;line-height:1.1}
 .cv-big svg{position:absolute;left:4%;bottom:-.9cqw;width:92%;height:1.6cqw;overflow:visible}
 .cv-en{margin-top:2.6cqw;font-size:2.2cqw;letter-spacing:.42em;color:var(--slate)}
 .cv-date{display:flex;align-items:center;justify-content:center;gap:1.4cqw;margin-top:1.8cqw;color:var(--slate)}
@@ -89,7 +89,7 @@ body.intro .wave{stroke-dashoffset:120!important}
 .band{position:absolute;left:0;right:0;bottom:0;height:34%;z-index:2}
 .band svg{position:absolute;inset:0;width:100%;height:100%}
 .band .t{fill:var(--slate)}
-.band .s{position:absolute;left:0;right:0;bottom:0;height:78%;opacity:.55}
+.band .s{position:absolute;left:0;right:0;bottom:0;height:62%;opacity:.4}
 .band .s svg{fill:var(--slate2)}
 .figure{position:absolute;left:50%;bottom:7.5cqw;width:4.6cqw;height:9cqw;transform:translateX(-50%);z-index:3}
 .figure i{position:absolute;left:50%;transform:translateX(-50%);border-radius:50%}
@@ -107,7 +107,6 @@ body.intro .wave{stroke-dashoffset:120!important}
     <div class="cv-date rv" style="--d:.5s"><b>12</b><i></i><span>MON.</span><i></i><b>07</b></div>
   </div>
   <div class="band"><svg><use href="#tear"/></svg><svg class="t" viewBox="0 0 160 30" preserveAspectRatio="none"><use href="#tear"/></svg><div class="s"><svg viewBox="0 0 160 40" preserveAspectRatio="xMidYMax slice"><use href="#shelf"/></svg></div></div>
-  <div class="figure rv" style="--d:.8s"><i class="bd"></i><i class="hd"></i></div>
   <div class="brand">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
@@ -125,27 +124,26 @@ body.intro .wave{stroke-dashoffset:120!important}
 
 <!-- ticket shared -->
 <style>
-.tk{position:absolute;left:20cqw;right:20cqw;top:0;bottom:0;margin:auto 0;height:fit-content;min-height:24cqw;max-height:46cqw;z-index:2;color:var(--ivory);padding:3.4cqw 6cqw 2.6cqw;display:flex;flex-direction:column;background-color:var(--slate);background-image:repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#00000010 0 1px,transparent 1px 7px);-webkit-mask:radial-gradient(circle .85cqw at 0 50%,#0000 96%,#000) left/51% 2.3cqw repeat-y,radial-gradient(circle .85cqw at 100% 50%,#0000 96%,#000) right/51% 2.3cqw repeat-y;mask:radial-gradient(circle .85cqw at 0 50%,#0000 96%,#000) left/51% 2.3cqw repeat-y,radial-gradient(circle .85cqw at 100% 50%,#0000 96%,#000) right/51% 2.3cqw repeat-y}
+.tk{position:absolute;left:13cqw;right:13cqw;top:0;bottom:0;margin:auto 0;height:fit-content;max-height:46cqw;z-index:2;color:var(--ivory);padding:3.8cqw 7.5cqw 3.6cqw;display:flex;flex-direction:column;background-color:var(--slate);background-image:repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#00000010 0 1px,transparent 1px 7px);-webkit-mask:radial-gradient(circle .85cqw at 0 50%,#0000 96%,#000) left/51% 2.3cqw repeat-y,radial-gradient(circle .85cqw at 100% 50%,#0000 96%,#000) right/51% 2.3cqw repeat-y;mask:radial-gradient(circle .85cqw at 0 50%,#0000 96%,#000) left/51% 2.3cqw repeat-y,radial-gradient(circle .85cqw at 100% 50%,#0000 96%,#000) right/51% 2.3cqw repeat-y}
 .tk.on-in{transition:none}
 .tk h2{margin:0;text-align:center;font-size:4.6cqw;font-weight:900;letter-spacing:.32em;padding-left:.32em;line-height:1.15}
 .tk .en{text-align:center;font-size:1.75cqw;letter-spacing:.32em;margin-top:.6cqw;color:#dfe5ee}
 .dash{border:0;border-top:.22cqw dashed #e9edf2aa;margin:1.8cqw 0 1.6cqw}
-.rows{list-style:none;margin:0 0 .6cqw;padding:0;display:flex;flex-direction:column;gap:1.6cqw}
-.rows li{display:flex;align-items:baseline;gap:1.2cqw;font-size:2.35cqw;font-weight:700;line-height:1.35}
-.rows li span{flex:none;max-width:80%}
-.rows li::after{content:"";flex:1;border-bottom:.18cqw dashed #e9edf280;transform:translateY(-.5cqw)}
-.rows li small{display:block;font-size:1.45cqw;font-weight:500;color:#d6dde7;margin-top:.3cqw}
+.rows{list-style:none;margin:.4cqw 0 0;padding:0;display:flex;flex-direction:column;gap:2.1cqw;text-align:left}
+.rows li{display:flex;align-items:baseline;gap:1.4cqw;font-size:2.6cqw;font-weight:700;line-height:1.4}
+.rows li span{flex:1;text-wrap:balance}
+.rows li::before{content:"";flex:none;width:.8cqw;height:.8cqw;background:var(--orange);transform:translateY(-.35cqw) rotate(45deg)}
+.rows li small{display:block;font-size:1.7cqw;font-weight:500;color:#e6ebf2;margin-top:.5cqw}
 .rows a{color:#f3c9a6;text-decoration:underline;text-underline-offset:.3em}
 .tk .foot{display:flex;justify-content:space-between;align-items:center;font-size:1.4cqw;letter-spacing:.2em;color:#d6dde7;margin-top:1.4cqw}
 .tk .foot b{color:#f3c9a6;font-weight:500;letter-spacing:.1em}
-.side{position:absolute;right:4cqw;bottom:3.2cqw;z-index:3;color:var(--slate);font-size:1.4cqw;letter-spacing:.25em;text-align:right;line-height:1.6}
 .num{position:absolute;left:4cqw;bottom:3cqw;z-index:3;color:var(--slate);font-size:1.4cqw;letter-spacing:.2em}
 .num b{display:block;font-size:4.4cqw;color:var(--orange);font-weight:500;letter-spacing:0;line-height:1}
 </style>
 
 <!-- 2 section -->
 <style>
-.sec .tk{min-height:22cqw;left:15cqw;right:15cqw;justify-content:center;text-align:center}
+.sec .tk{left:13cqw;right:13cqw;justify-content:center;text-align:center}
 .sec .tk h2{font-size:4cqw;letter-spacing:.2em;padding-left:.2em;line-height:1.45}
 .sec .flow{display:flex;justify-content:center;align-items:center;gap:1.4cqw;font-size:1.9cqw;color:#dfe5ee;margin-top:.4cqw}
 .sec .flow i{display:block;width:5cqw;height:.18cqw;background:var(--orange)}
@@ -173,7 +171,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     </ul>
   </div>
   <div class="num"><b>01</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <!-- website spotlight -->
@@ -182,10 +180,10 @@ body.intro .wave{stroke-dashoffset:120!important}
 .web .url{display:block;text-align:center;font-size:3.6cqw;font-weight:700;color:var(--ivory);text-decoration:none;letter-spacing:.03em;margin:.6cqw 0 .2cqw}
 .web .url span{border-bottom:.3cqw solid var(--orange);padding-bottom:.2cqw}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw;margin-top:1.8cqw}
-.feat div{border:.18cqw dashed #e9edf280;padding:1.4cqw 1.6cqw;display:flex;flex-direction:column;justify-content:center}
+.feat div{background:#ffffff14;padding:1.6cqw 1.8cqw;display:flex;flex-direction:column;justify-content:center}
 .feat b{font-size:2.3cqw}
-.feat p{margin:.5cqw 0 0;font-size:1.5cqw;color:#d6dde7;line-height:1.5}
-.web .ask{text-align:center;font-size:2cqw;margin-top:1.6cqw;color:#f3c9a6}
+.feat p{margin:.5cqw 0 0;font-size:1.65cqw;color:#e8edf3;line-height:1.5}
+.web .ask{text-align:center;font-size:2.1cqw;margin-top:1.8cqw;color:#f8d9bf}
 </style>
 <section class="slide web"><div class="stage">
   <div class="paper"></div>
@@ -201,7 +199,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     <div class="ask rv" style="--d:.65s">再次拜託大家多多點擊，分享給同學與直屬</div>
   </div>
   <div class="num"><b>01</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <section class="slide"><div class="stage">
@@ -215,7 +213,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     </ul>
   </div>
   <div class="num"><b>02</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <section class="slide"><div class="stage">
@@ -229,7 +227,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     </ul>
   </div>
   <div class="num"><b>03</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <section class="slide"><div class="stage">
@@ -242,7 +240,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     </ul>
   </div>
   <div class="num"><b>04</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <section class="slide"><div class="stage">
@@ -256,7 +254,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     </ul>
   </div>
   <div class="num"><b>05</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <section class="slide"><div class="stage">
@@ -269,7 +267,7 @@ body.intro .wave{stroke-dashoffset:120!important}
     </ul>
   </div>
   <div class="num"><b>06</b>報告</div>
-  <div class="side">B15 NTU LIS SA</div>
+  <div class="brand dk">臺大圖資系學會　NTU LIS SA</div>
 </div></section>
 
 <!-- discussion -->
@@ -291,7 +289,7 @@ body.intro .wave{stroke-dashoffset:120!important}
 <!-- end -->
 <style>
 .end-t{position:absolute;left:0;right:0;top:12cqw;text-align:center;z-index:3;color:var(--slate)}
-.end-t h2{position:relative;display:inline-block;margin:0;font-size:7.4cqw;font-weight:700;letter-spacing:.4em;padding-left:.4em}
+.end-t h2{position:relative;display:inline-block;margin:0;font-size:5.4cqw;font-weight:700;letter-spacing:.1em;padding-left:.1em;white-space:nowrap;color:#24344b}
 .end-t h2 svg{position:absolute;left:4%;bottom:-1cqw;width:92%;height:1.6cqw;overflow:visible}
 .end-t p{margin:1.6cqw 0 0;font-size:2cqw;letter-spacing:.4em}
 </style>
